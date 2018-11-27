@@ -5,7 +5,8 @@ Nov 27, 2018
 
 Group 4 Response to Group 2 - Question 2
 
-	I believe that it is unconstitutional to deny lifelong ownership of intellectual property (the 14th Amendment, as mentioned in the presentation).     
+	I believe that it is unconstitutional to deny lifelong ownership of 
+intellectual property (the 14th Amendment, as mentioned in the presentation).     
 As long as someone is alive, they deserve the right to claim ownership of content that they have created themselves.     
 Hard work resulting in success and profit can easily become someone’s life work and I find it unfair for it to be discredited by pirates and copycats.     
 Creators can benefit from their works as long as they exist and the copyright is active; if someone pirates it then it is similar to plain old theft because they are taking away someone’s money or profit.     
